@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/rotate-ee/vibecode/releases/download/v1.2.1/PixelFontEditor-Setup.exe",
-  "sha256": "48f6dfb11c8102792e8d213939465c47cc8362e677bb74c086e537a836f52a8e",
-  "notes": "Убрано поле адреса обновлений"
+  "version": "1.3.0",
+  "url": "https://github.com/rotate-ee/vibecode/releases/download/v1.3.0/PixelFontEditor-Setup.exe",
+  "sha256": "f3f2dbc8c7b00ae70d721c40c3c745e3dabe6afb7f331a415dbfe74ea9b4a1a5",
+  "notes": "Копирование символов из другого шрифта, инверсия всего шрифта"
 }
